@@ -1,0 +1,32 @@
+
+.paypal-btn,
+.card-btn {
+  width: 100%;
+  padding: 0.9rem;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.paypal-btn {
+  background-color: #0070ba;
+  color: white;
+  font-weight: bold;
+}
+
+.card-btn {
+  background-color: black;
+  color: white;
+  font-weight: 500;
+}
+
+.paypal-btn:hover {
+  background-color: #005c9c;
+}
+
+.card-btn:hover {
+  background-color: #333;
+}

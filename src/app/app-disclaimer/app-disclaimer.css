@@ -1,0 +1,85 @@
+.donation-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.donation-modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 14px;
+  max-width: 420px;
+  width: 90vw;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+}
+
+.donation-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: #e91e63;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.blue {
+  color: #2196f3;
+}
+
+.thanks {
+  color: #e91e63;
+  font-size: 0.95em;
+  font-weight: 500;
+}
+
+.amount-box {
+  margin: 1rem 0;
+}
+
+.amount-box label {
+  font-size: 1.5rem;
+  vertical-align: middle;
+}
+
+.amount-box input {
+  width: 80px;
+  font-size: 1.5rem;
+  text-align: center;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  margin: 0 0.5rem;
+}
+
+.amount-box span {
+  display: block;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.amount-box small {
+  display: block;
+  font-size: 0.8rem;
+  color: gray;
+}
+
+
+.powered {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: gray;
+}

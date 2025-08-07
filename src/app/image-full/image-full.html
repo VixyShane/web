@@ -1,0 +1,5 @@
+@if (selectedImage) {
+  <div class="viewer" (click)="close()">
+    <img class="image" [src]="getImageUrl()" (click)="close()"/>
+  </div>
+}

@@ -1,0 +1,30 @@
+@if (showDonation){
+<div class="donation-overlay" (click)="close()">
+  <div class="donation-modal" (click)="$event.stopPropagation()">
+    <img [src]=getImageUrl() class="donation-avatar" />
+    <h2>Unlock Exclusive Content!</h2>
+    <p class="highlight">Hi there!</p>
+    <p>Staying beautiful and continuing to bring you joy — that's a job too.</p>
+
+    <p class="bold">Would you like to support my work?</p>
+    <p>
+      You can make a donation of any amount via PayPal or credit/debit card.
+    </p>
+    <p>
+      As a thank you, you'll get full access to all <span class="blue">photos</span> and <span class="blue">videos</span> for <b>20 days</b>.
+    </p>
+    <p>No account or personal info required.</p>
+    <p class="thanks">Thank you for your support! 💖</p>
+
+    <div class="amount-box">
+      <label>€</label>
+      <input type="number" [formControl]="donationAmount"  min="1"/>
+
+      <span>EUR</span>
+      <small>approx ${{approxUSD}} USD</small>
+    </div>
+    <app-donation [donationAmount]="donationAmount.value" (payed)="onPayed()" />
+  </div>
+</div>
+
+}

@@ -1,0 +1,14 @@
+@if (selectedVideo){
+<div
+  class="video-overlay"
+  (click)="close()"
+>
+  <video
+    [src]="getVideoUrl()"
+    controls
+    autoplay
+    (click)="$event.stopPropagation()"
+    class="video-player"
+  ></video>
+</div>
+}

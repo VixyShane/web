@@ -1,0 +1,39 @@
+<div class="fotos f1">
+  <img [src]="getImageUrl(src)" style="width: 100%; height: 100%; cursor: pointer;"  (click)="onImageClick()">
+
+
+  @if (!isLiked()) {
+    <img src="/files/corazon.png" style="position:absolute; top:1vh; right:1vh; height:3vh" (click)="onLikeClick()">
+  } @else {
+    <img src="/files/corazon2.png" style="position:absolute; top:1vh; right:1vh; height:3vh" (click)="onLikeClick()">
+  }
+  @if (isBlocked()) {
+    @if (!isVideo()) {
+      <div class="glass desbloquear"
+           style="position: absolute; width: calc(100% - 20px); height: calc(100% - 20px); top:10px; left: 10px; pointer-events: none;">
+        <img class="centrar" src="/files/candado-abierto.png" style="height: 3vh; pointer-events: none;">
+        <div class="centrar" style="margin-top: 3vh; font-size: 1.5vh; pointer-events: none;">Unlock</div>
+      </div>
+    } @else {
+      <div class="glass desbloquear"
+           style="position: absolute; width: calc(100% - 20px); height: calc(100% - 20px); top:10px; left: 10px; pointer-events: none;" >
+        <img class="centrar" src="/files/candado-abierto.png" style="height: 3vh; margin-top: -2vh; pointer-events: none;">
+
+        <div class="centrar" style="margin-top: 3vh; font-size: 1.5vh; text-align: center; font-weight: bold; pointer-events: none;">
+          unlock <br>
+
+          <!-- СТРОКА: VIDEO + ИКОНКА -->
+          <span style="font-size: 2vh; display: inline-flex; align-items: center; gap: 0.5vh; pointer-events: none;">
+      VIDEO
+      <img src="/files/video2.png" style="height: 1.8vh; pointer-events: none;" >
+    </span>
+        </div>
+      </div>
+    }
+  } @else {
+    @if (isVideo()) {
+      <img src="/files/video2.png" class="centrar" style="height: 6vh; opacity: .8; pointer-events: none;">
+    }
+  }
+</div>
+
